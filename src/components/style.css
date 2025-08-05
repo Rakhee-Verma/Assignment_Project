@@ -1,0 +1,20 @@
+.hero-section{
+    background: linear-gradient(to right, #FFE6A5, #fef4e0);
+}
+.text{
+    color: #3A643C;
+}
+.hero-text{
+    font-size: 0.8rem;
+}
+.bttn{
+    background: #3A643C;
+    border: none;
+    border-radius: 12px;
+    color: #ffffff;
+    width: 35%;
+    height: 45px;
+    font-size: 1rem;
+    font-weight: 600;
+
+}

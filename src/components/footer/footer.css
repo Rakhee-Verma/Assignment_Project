@@ -1,0 +1,14 @@
+.footer {
+  background: #DBDCC4;
+
+}
+
+.social-icon {
+  color: #2d4b37;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #1a2f1d;
+}
