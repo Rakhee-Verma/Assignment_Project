@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #373636;
+    width: 100%;
+}
+
+.header-text {
+    color: #D9D9D9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header-text .txt {
+    font-size: 1.1rem;
+    margin-left: 2.5rem;
+}
+
+.header-join {
+    width: 330px;
+    height: 45px;
+    background-color: #3A643B;
+    color: #fff;
+    border-radius: 16px;
+    font-size: 1rem;
+
+}
+
+.navbar {
+    background: #FFF7E2;
+    /* padding: 1rem; */
+    
+}
+
+.nav-icon {
+    color: #3A643C;
+
+}
+.faq-nav{
+    margin-left: 7rem;
+}
+.nav-item{
+    margin-left: 1.3rem;
+}
+
+.txtt {
+    color: #3A643B;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+
+}
+
+.contact-header {
+    padding-right: 22rem;
+}
+
+.navbar-toggler {
+    margin-top: 0.5rem;
+}
+
+.icon {
+    background: #D2D9D2;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    margin-left: 1.2rem;
+}
+
+/* footer css*/
+.footer {
+    background: #DBDCC4;
+
+}
+
+.social-icon {
+    color: #2d4b37;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #1a2f1d;
+}
+
+.submit-form {
+    width: 250px;
+    padding: 0.2rem;
+    border-radius: 1rem;
+    height: 40px;
+}
+
+.submit-form input {
+    margin-top: 1rem;
+    width: 160px;
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
+    height: 100%;
+    padding: 0.9rem;
+    border: none;
+}
+
+.submit-form button {
+    width: 80px;
+    border: none;
+    height: 100%;
+    padding-bottom: 0.04rem;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background-color: #000;
+    color: #fff;
+}
+/*  */
+/* ========== Responsive Styles ========== */
+
+/* Tablets (≤768px) */
+@media (max-width: 768px) {
+  .contact-header {
+    justify-content: center;
+    padding-right: 0;
+    font-size: 14px;
+    margin-bottom: 0.5rem;
+  }
+
+  .navbar-brand {
+    margin: 0 auto;
+    width: 150px !important;
+  }
+
+  .faq-nav {
+    margin-left: 0;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .faq-nav .nav-link {
+    font-size: 15px;
+    padding: 8px;
+  }
+
+  .navbar-collapse {
+    margin-top: 1rem;
+  }
+
+  .icon {
+    width: 24px;
+    height: 24px;
+    margin-left: 0.6rem;
+  }
+
+  .icon img {
+    width: 13px;
+  }
+
+  .ps-4 {
+    padding-left: 1rem !important;
+  }
+
+  .input-group {
+    max-width: 90% !important;
+  }
+
+  .input-group-text {
+    padding: 6px 10px;
+  }
+
+  .form-control {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+}
+
+/* Mobile (≤576px) */
+@media (max-width: 576px) {
+  .navbar .container-fluid {
+    text-align: center;
+  }
+
+  .navbar .w-100.d-flex.align-items-center {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .faq-nav .nav-link {
+    font-size: 14px;
+    padding: 6px;
+  }
+
+  .navbar-toggler {
+    margin: 0.5rem auto;
+  }
+
+  .icon {
+    width: 22px;
+    height: 22px;
+    margin: 0 4px;
+  }
+
+  .icon img {
+    width: 12px;
+  }
+
+  .ps-4 img {
+    width: 8px;
+  }
+
+  .input-group-text img {
+    height: 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}

@@ -1,6 +1,7 @@
 import "./header.css";
 import amrutamImg from '../../assets/images/amrutam.png';
 import { FaUserPlus } from 'react-icons/fa';
+import { Link } from "react-router-dom";
 
 export const Header = () => {
     return (
@@ -25,8 +26,8 @@ export const Header = () => {
                     <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                         <span className="navbar-toggler-icon"></span>
                     </button>
-                    <div className="collapse navbar-collapse justify-content-center" id="navbarNav">
-                        <ul className="navbar-nav ">
+                    <div className="collapse navbar-collapse justify-content-center " id="navbarNav">
+                        <ul className="navbar-nav main-navbar title">
                             <li className="nav-item">
                                 <a className="nav-link" href="#">About Us</a>
                             </li>
@@ -34,7 +35,7 @@ export const Header = () => {
                                 <a className="nav-link" href="#">Onboarding</a>
                             </li>
                             <li className="nav-item">
-                                <a className="nav-link" href="#">FAQ</a>
+                                <Link className="nav-link text-muted" to="/faq">FAQ</Link>
                             </li>
                             <li className="nav-item">
                                 <a className="nav-link" href="#">Testimonials</a>

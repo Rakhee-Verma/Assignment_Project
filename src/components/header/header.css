@@ -15,6 +15,9 @@
     align-items: center;
     flex-wrap: wrap;
 }
+.main-navbar{
+    margin-right: 1.2rem;
+}
 
 .header-text .txt {
     font-size: 1.1rem;

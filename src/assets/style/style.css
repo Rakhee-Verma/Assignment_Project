@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: DM Sans;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* Ayurveda css */
+
+.download-section {
+  background: #FFF7E2;
+
+}
+
+.title {
+  letter-spacing: 1px;
+}
+
+.download-section .textt {
+  color: #3A643B;
+}
+
+.icon-img {
+  width: 35px;
+  height: 35px;
+  padding: 0.2rem 0 0 0.2rem;
+  /* text-align: center; */
+  border: 1px solid #3A643B;
+}
+
+.store-badge {
+  height: 50px;
+  cursor: pointer;
+}
+
+.icon-app {
+  color: #3A643C;
+  border-radius: 0.5rem;
+}
+.col-md-7{
+  padding-left: 10rem;
+}
+ .ellipse-div{
+  width: 150px;
+ }
+ .frame-img {
+  margin-left: 10rem;
+ }
+.phone-imgg {
+  background: #DFDFC7;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  position: sticky;
+  overflow: visible;
+  z-index: 1;
+
+}
+
+/* tabs */
+.tab-container {
+  background: #FFF7E2;
+
+}
+
+.faq-list {
+  width: 950px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.faq-list .ans-text {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.faq-list .fw-medium {
+  font-weight: 500;
+}

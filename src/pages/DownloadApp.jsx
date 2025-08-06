@@ -51,60 +51,60 @@ const DownloadApp = () => {
                 </div>
               </div>
               <div className="d-flex gap-3">
-              <img
-                src={googlePayImg}
-                alt="Google Play"
-                className="store-badge"
-              />
-              <img
-                src={appStoreImg}
-                alt="App Store"
-                className="store-badge"
-              />
+                <img
+                  src={googlePayImg}
+                  alt="Google Play"
+                  className="store-badge"
+                />
+                <img
+                  src={appStoreImg}
+                  alt="App Store"
+                  className="store-badge"
+                />
+              </div>
             </div>
-            </div>
-            
+
           </div>
           <div className=" col-md-6">
             <div className="row">
-<div className="col-2 position-relative">
-  <img
-    src={MaskGroup}
-    alt="MaskGroup"
-    className="mask-group"
-  />
-  <img
-    src={MaskGroup1}
-    alt="MaskGroup1"
-    className="mask-img1"
-  />
-</div>
+              <div className="col-2 position-relative">
+                <img
+                  src={MaskGroup}
+                  alt="MaskGroup"
+                  className="mask-group"
+                />
+                <img
+                  src={MaskGroup1}
+                  alt="MaskGroup1"
+                  className="mask-img1"
+                />
+              </div>
 
-<div className="col-8 mb-5 position-relative">
-  <img
-    src={AppointmentImg}
-    alt="AppointmentImg"
-    className="appointment-img img-fluid"
-  />
-</div>
+              <div className="col-8 mb-5 position-relative">
+                <img
+                  src={AppointmentImg}
+                  alt="AppointmentImg"
+                  className="appointment-img img-fluid"
+                />
+              </div>
 
-<div className="col-2 position-relative">
-  <img
-    src={Group1Img}
-    alt="Group1Img"
-    className="group1-img"
-  />
-  <img
-    src={Group2Img}
-    alt="Group2Img"
-    className="group2-img"
-  />
-  <img
-    src={group3Img}
-    alt="group3"
-    className="group3-img"
-  />
-</div>
+              <div className="col-2 position-relative">
+                <img
+                  src={Group1Img}
+                  alt="Group1Img"
+                  className="group1-img"
+                />
+                <img
+                  src={Group2Img}
+                  alt="Group2Img"
+                  className="group2-img"
+                />
+                <img
+                  src={group3Img}
+                  alt="group3"
+                  className="group3-img"
+                />
+              </div>
 
 
             </div>

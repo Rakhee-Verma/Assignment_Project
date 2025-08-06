@@ -37,33 +37,19 @@ export const DoctorsChooseUs = () => {
                                 <img
                                     src={callIcon}
                                     alt="callIcon"
-                                    className="position-absolute img-fluid"
-                                    style={{
-                                        top: '0',
-                                        left: '10%',
-                                        width: '50px'
-                                    }}
+                                    className="position-absolute icon-imgg img-fluid"
                                 />
                                 <img
                                     src={frame1Img}
                                     alt="Doctor card"
-                                    className="position-absolute img-fluid rounded"
-                                    style={{
-                                        top: '30%',
-                                        left: '50%',
-                                        width: '100%',
-                                        height: '70px'
-                                    }}
+                                    className="position-absolute frame1-img img-fluid rounded"
+                                    
                                 />
                                 <img
                                     src={frame2Img}
                                     alt="Connecting box"
-                                    className="position-absolute img-fluid rounded"
-                                    style={{
-                                        top: '75%',
-                                        left: '-15%',
-                                        width: '70%'
-                                    }}
+                                    className="position-absolute frame2-img img-fluid rounded"
+                                    
                                 />
 
                             </div>
@@ -89,34 +75,20 @@ export const DoctorsChooseUs = () => {
                                 <img
                                     src={frame4Img}
                                     alt="callIcon"
-                                    className="position-absolute img-fluid"
-                                    style={{
-                                        top: '0',
-                                        left: '10%',
-                                        width: '50px'
-                                    }}
+                                    className="position-absolute frame4-img img-fluid"
+                                   
                                 />
                                 <img
                                     src={frame3Img}
                                     alt="Doctor card"
                                     className="position-absolute img-fluid rounded frame3-img"
-                                    style={{
-                                        top: '1.5rem',
-                                        left: '7rem',
-                                        width: '100%',
-                                        height: '130px'
-                                    }}
+                                   
                                 />
                                 <img
                                     src={homeFrame}
                                     alt="Connecting box"
-                                    className="position-absolute img-fluid rounded"
-                                    style={{
-                                        top: '35%',
-                                        left: '-25%',
-                                        width: '60%',
-                                        height: "180px"
-                                    }}
+                                    className="position-absolute img-fluid rounded home-frame"
+                                   
                                 />
 
                             </div>
@@ -124,7 +96,7 @@ export const DoctorsChooseUs = () => {
                     </div>
                     <div className="row align-items-center my-5 gy-4">
                         <div className="col-md-6 ps-5">
-                            <div className="d-flex position-relative">
+                            <div className="d-flex flex-wrap position-relative">
                                 <img
                                     src={Vector2Img}
                                     alt="background"
@@ -134,38 +106,25 @@ export const DoctorsChooseUs = () => {
                                 <img
                                     src={frame5Img}
                                     alt="Select session mode"
-                                    className="img-fluid rounded position-absolute"
-                                    style={{
-                                        top: '1.9rem',
-                                        left: '-10%',
-                                        width: '40%',
-                                        height: "80px"
-                                    }}
+                                    className="img-fluid rounded position-absolute frame5-img"
+                                  
                                 />
                                 <img
                                     src={frame10Img}
                                     alt="icon"
-                                    className="position-absolute iconImg img-fluid p-2"
-                                    style={{
-                                        top: '1.9rem',
-                                        left: '34%'
-                                    }}
+                                    className="position-absolute iconImg img-fluid p-2 frame10-img"
+                                    
                                 />
                                 <img
                                     src={chatFrameImg}
                                     alt="Patient Info"
-                                    className="img-fluid rounded position-absolute"
-                                    style={{
-                                        top: '8rem',
-                                        left: '26%',
-                                        width: '150px',
-                                        height: "100px"
-                                    }}
+                                    className="img-fluid rounded position-absolute chatFrame-img"
+                                   
                                 />
                             </div>
                         </div>
 
-                        <div className="col-md-6 mb-5" >
+                        <div className="col-md-6 pt-5 mb-5" >
                             <h5 className="fw-bold text title mb-2 ps-5 ">Choose Your Session Mode</h5>
                             <p className="text-muted title ps-5 me-4">
                                 Amrutam offers you to connect with patients via Instant Chat, Instant Call, or Schedule Video call. Each option offers flexibility and personalized care to suit individual needs.
@@ -185,29 +144,20 @@ export const DoctorsChooseUs = () => {
                                     width="180px" />
                                 <img src={frame9Img}
                                     alt="icon"
-                                    className="img-fluid call-icon px-2 position-absolute"
-                                    style={{
-                                        top: '2%',
-                                        right: '63%',
-                                    }} />
+                                    className="img-fluid call-icon px-2 position-absolute frame9-img"
+                                    />
                                 <img
                                     src={frame7Img}
                                     alt="Wallet Summary"
-                                    className="img-fluid rounded  position-absolute"
-                                    width='250px'
-                                    style={{
-                                        right: "-52%",
-                                    }}
+                                    className="img-fluid rounded  position-absolute frame7-img"
+                                   
                                 />
                                 <img
                                     src={frame6Img}
                                     alt="Recent Withdrawal"
-                                    className="img-fluid rounded mt-4 ms-3  position-absolute"
+                                    className="img-fluid rounded mt-4 ms-3  position-absolute frame6-img"
                                     width='220px'
-                                    style={{
-                                        top: '38%',
-                                        right: "50%",
-                                    }}
+                                    
                                 />
                             </div>
                         </div>
@@ -224,31 +174,21 @@ export const DoctorsChooseUs = () => {
                                 <img
                                     src={frame8Img}
                                     alt="Toggle Option"
-                                    className="img-fluid rounded position-absolute mt-5"
-                                    width="150px"
-                                    style={{
-                                        top: '-12%',
-                                        left: '-4%',
-                                    }}
+                                    className="img-fluid rounded position-absolute mt-5 frame8-img"
+                                   
+                                    
                                 />
                                 <img
                                     src={frame11Img}
                                     alt="icon"
-                                    className="img-fluid iconImg position-absolute p-2"
-                                    style={{
-                                        top: '-8%',     
-                                        left: '62%'     
-                                    }}
+                                    className="img-fluid iconImg position-absolute p-2 frame11-img"
+                                   
                                 />
                                 <img
                                     src={frame12Img}
                                     alt="Doctor Card"
-                                    className="img-fluid rounded me-5 pe-4 position-absolute"
-                                    width="300px"
-                                    style={{
-                                        right: '-75%',
-                                        top: '75%'    
-                                    }}
+                                    className="img-fluid rounded me-5 pe-4 position-absolute frame12-img"
+                                    
                                 />
                             </div>
 
