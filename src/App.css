@@ -212,6 +212,7 @@ html {
   .appointment-img {
     position: relative;
     top: auto;
+    left: -4%;
     transform: none;
     margin: 0 auto;
     display: block;
@@ -220,26 +221,26 @@ html {
 
   .mask-group {
     position: relative;
-    top: auto;
-    left: auto;
-    width: 45px;
+    top: 5%;
+    left: 110%;
+    width: 50px;
     margin: 10px auto;
     display: block;
   }
 
   .group1-img {
     position: relative;
-    top: auto;
-    right: auto;
-    width: 45px;
+    top: 24%;
+    right: 180%;
+    width: 50px;
     margin: 10px auto;
     display: block;
   }
 
   .group2-img {
     position: relative;
-    top: auto;
-    left: auto;
+    top: 40%;
+    left: -185%;
     width: 35px;
     margin: 10px auto;
     display: block;
@@ -247,17 +248,17 @@ html {
 
   .group3-img {
     position: relative;
-    top: auto;
-    right: auto;
-    width: 200px;
+    top: -13%;
+    right: 400%;
+    width: 230px;
     margin: 10px auto;
     display: block;
   }
 
   .mask-img1 {
     position: relative;
-    top: auto;
-    left: auto;
+    top: 28%;
+    left: 150%;
     width: 35px;
     margin: 10px auto;
     display: block;
@@ -271,4 +272,52 @@ html {
   .download-section .col-md-6 {
     width: 100%;
   }
+}
+@media (max-width: 414px) {
+  .mask-group {
+    position: relative;
+    top: 5%;
+    left: 20%;
+    width: 50px;
+    margin: 10px auto;
+    display: block;
+  }
+
+  .group1-img {
+    position: relative;
+    top: 24%;
+    right: 120%;
+    width: 50px;
+    margin: 10px auto;
+    display: block;
+  }
+
+  .group2-img {
+    position: relative;
+    top: 40%;
+    left: -135%;
+    width: 35px;
+    margin: 10px auto;
+    display: block;
+  }
+
+  .group3-img {
+    position: relative;
+    top: -13%;
+    right: 610%;
+    width: 230px;
+    margin: 10px auto;
+    display: block;
+  }
+
+  .mask-img1 {
+    position: relative;
+    top: 28%;
+    left: 100%;
+    width: 35px;
+    margin: 10px auto;
+    display: block;
+  }
+
+ 
 }
