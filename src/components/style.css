@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #373636;
+    width: 100%;
+}
+
+.header-text {
+    color: #D9D9D9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header-text .txt {
+    font-size: 1.1rem;
+    margin-left: 2.5rem;
+}
+
+.header-join {
+    width: 330px;
+    height: 45px;
+    background-color: #3A643B;
+    color: #fff;
+    border-radius: 16px;
+    font-size: 1rem;
+
+}
+
+.navbar {
+    background: #FFF7E2;
+    /* padding: 1rem; */
+    
+}
+
+.nav-icon {
+    color: #3A643C;
+
+}
+.navbar-nav{
+    margin-left: 7rem;
+}
+.nav-item{
+    margin-left: 1.3rem;
+}
+
+.text {
+    color: #3A643B;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+
+}
+
+.contact-header {
+    padding-right: 22rem;
+}
+
+.navbar-toggler {
+    margin-top: 0.5rem;
+}
+
+.icon {
+    background: #D2D9D2;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    margin-left: 1.2rem;
+}
+
+/* footer css*/
+.footer {
+    background: #DBDCC4;
+
+}
+
+.social-icon {
+    color: #2d4b37;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #1a2f1d;
+}
+
+.submit-form {
+    width: 250px;
+    padding: 0.2rem;
+    border-radius: 1rem;
+    height: 40px;
+}
+
+.submit-form input {
+    margin-top: 1rem;
+    width: 160px;
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
+    height: 100%;
+    padding: 0.9rem;
+    border: none;
+}
+
+.submit-form button {
+    width: 80px;
+    border: none;
+    height: 100%;
+    padding-bottom: 0.04rem;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background-color: #000;
+    color: #fff;
+}
